@@ -29,9 +29,9 @@ open Ganache copy “PRIVATE KEY” from keys section —> go to MetaMask —> c
 
 
 ## Installation:
-$ npm install react-metamask-login-button
-or
-$ yarn add react-metamask-login-button
+```$ npm install react-metamask-login-button```   
+or   
+```$ yarn add react-metamask-login-button```
 
 
 ## Usage:
