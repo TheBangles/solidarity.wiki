@@ -6,7 +6,7 @@
 - it is an extension that allows any regular user from a Web application to connect to the Ethereum network and interact with DApps(Decentralized Applications).
 
 **Dapps:**
--  is a concept short for decentralized apps, are a new type of web application that are built on top of the Ethereum blockchain. These applications often require users to submit transactions to the blockchain, or use keys [ link to keys] to sign messages.
+- short for decentralized apps, are a new type of web application that are built on top of the Ethereum blockchain. These applications often require users to submit transactions to the blockchain, or use keys [ link to keys] to sign messages.
 
 
 ## Why MetaMask:
