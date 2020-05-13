@@ -18,14 +18,13 @@
 - MetaMask works like a bridge between normal browsers and the Ethereum blockchain
 - it connects React App to Ganache, and connects Web3.js to a contract
 
-![MetaMask Connection](https://drive.google.com/open?id=1BrMSBgUue8_da-tUVZ_EA87Wapx_f4LJ)￼
-
+<img src="https://i.ibb.co/vHPN0pK/Screen-Shot-2020-05-12-at-7-53-20-PM.png" width="300" />
 
 ## MetaMask Tutorial:
-**Connecting MetaMask and Ganache:**
+* **Connecting MetaMask and Ganache:**  
 open Ganache —> click on MetaMask browser extension —> click setting in MetaMask extension —> click network inside of the setting —> click add network —> copy and paste “RPC server” link from Ganache, eg: HTTP://127.0.0.1:7545 —> click Save - click the “Network” dropdown menu that’s on top right corner of the extension and next to the MetaMask “My account” icon —> change to the newly created network corresponding to the RPC server 
 
-**Import Gancche account to MetaMask extension:**
+* **Import Gancche account to MetaMask extension:**  
 open Ganache copy “PRIVATE KEY” from keys section —> go to MetaMask —> click “import account” —> paste the copied private key to the input box —> click “import”
 
 
@@ -57,10 +56,10 @@ ReactDOM.render(<App />, appElement);
 ```
 
 ## Resource:
-why MetaMask: https://www.toptal.com/ethereum/one-click-login-flows-a-metamask-tutorial#how-the-login-flow-works 
-what is MetaMask: https://medium.com/@markmuskardin/developing-a-blockchain-ui-checkout-flow-with-metamask-74adf99eda1  
-more: https://www.bitdegree.org/tutorials/metamask-wallet-review/ 
-installation: https://github.com/MetaMask/React-MetaMask-Login-Button
-MetaMask documentation: https://docs.metamask.io/guide/getting-started.html#basic-considerations 
-Dapp concept: https://metamask.io/ 
-data flow/ connection: https://observablehq.com/@consensys-academy/web3-js-and-metamask 
+why MetaMask: https://www.toptal.com/ethereum/one-click-login-flows-a-metamask-tutorial#how-the-login-flow-works   
+what is MetaMask: https://medium.com/@markmuskardin/developing-a-blockchain-ui-checkout-flow-with-metamask-74adf99eda1    
+more: https://www.bitdegree.org/tutorials/metamask-wallet-review/    
+installation: https://github.com/MetaMask/React-MetaMask-Login-Button  
+MetaMask documentation: https://docs.metamask.io/guide/getting-started.html#basic-considerations   
+Dapp concept: https://metamask.io/   
+data flow/ connection: https://observablehq.com/@consensys-academy/web3-js-and-metamask   
