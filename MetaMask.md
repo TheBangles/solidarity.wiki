@@ -15,16 +15,39 @@
 
 
 ## MetaMask Connection (Dataflow):
-- MetaMask works like a bridge between normal browsers and the Ethereum blockchain
+- MetaMask works like a bridge between normal browsers and the Ethereum blockchain
 - it connects React App to Ganache, and connects Web3.js to a contract
 
 <img src="https://i.ibb.co/vHPN0pK/Screen-Shot-2020-05-12-at-7-53-20-PM.png" width="300" />
 
+
 ## MetaMask Tutorial:
+
+**Setup MetaMask:**  
+_- For testing purpose, click on “Import Wallet”_
+_- For real case, click on “Create a Wallet”_  
+
+<img src="https://i.ibb.co/xFbf0wb/new.png" width="600" border="1">
+***
+
+
+_- Go to Ganache, copy wallet seed as circle in red rectangle below:_  
+
+<img src="https://i.ibb.co/pnqVrPV/wallet-seed.png" width="600" border="1">
+***
+
+_- Go back to MetaMask and paste the copied wallet seed:_  
+
+<img src="https://i.ibb.co/SXx0Q05/import.png" width="600" border="1">  
+
+_- Enter password and click “Import”. MetaMask account is successfully created._
+***
+
+
 * **Connecting MetaMask and Ganache:**  
 open Ganache —> click on MetaMask browser extension —> click setting in MetaMask extension —> click network inside of the setting —> click add network —> copy and paste “RPC server” link from Ganache, eg: HTTP://127.0.0.1:7545 —> click Save - click the “Network” dropdown menu that’s on top right corner of the extension and next to the MetaMask “My account” icon —> change to the newly created network corresponding to the RPC server 
 
-* **Import Gancche account to MetaMask extension:**  
+* **Import Ganache account to MetaMask extension:**  
 open Ganache copy “PRIVATE KEY” from keys section —> go to MetaMask —> click “import account” —> paste the copied private key to the input box —> click “import”
 
 
